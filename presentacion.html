@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de Software</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2rem;
+            color: #bdc3c7;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #1abc9c;
+        }
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: 20px auto;
+            display: grid;
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #1abc9c;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            background: #ecf0f1;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: #bdc3c7;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Soluciones en Desarrollo de Software</h1>
+        <p>Expertos en crear aplicaciones a tu medida</p>
+    </header>
+    <nav>
+        <a href="#about">Acerca de</a>
+        <a href="#services">Servicios</a>
+        <a href="#contact">Contacto</a>
+    </nav>
+    <main class="container">
+        <div class="card" id="about">
+            <h2>Acerca de Nosotros</h2>
+            <p>
+                Nos especializamos en **desarrollo de software a medida**, creando soluciones innovadoras y eficientes para empresas de todos los tamaños. Nuestro enfoque es siempre la calidad y la satisfacción del cliente.
+            </p>
+        </div>
+        <div class="card" id="services">
+            <h2>Nuestros Servicios</h2>
+            <ul>
+                <li>Desarrollo de Aplicaciones Web</li>
+                <li>Desarrollo de Aplicaciones Móviles (iOS & Android)</li>
+                <li>Consultoría y Arquitectura de Software</li>
+                <li>Mantenimiento y Soporte Técnico</li>
+            </ul>
+        </div>
+        <div class="card" id="contact">
+            <h2>Contacto</h2>
+            <p>Correo: <a href="mailto:cruzacostaantonio@gmail.com" style="color: #1abc9c; text-decoration: none;">antonio@gmail.com</a></p>
+            <p>Teléfono: +52 477 548 0878</p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Mi Empresa de Software | Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
